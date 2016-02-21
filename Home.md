@@ -4,6 +4,8 @@ Selamat datang di web wiki untuk buku "Membangun Aplikasi Profesional Berbasis W
 
 * Kami akan mengupdate web ini sesuai dengan masukan, pertanyaan dari para pembaca.
 
+* Silahkan klik pada link chapter di sidebar samping kanan untuk membaca detail dari penjelasan per chapter
+
 **Hafid Mukhlasin**
 
 Author This Book
